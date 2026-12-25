@@ -1,0 +1,20 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 环境依赖
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
